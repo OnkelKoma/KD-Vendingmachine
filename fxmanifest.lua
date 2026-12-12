@@ -4,10 +4,10 @@ lua54 'yes'
 use_experimental_fxv2_oal 'yes'
 
 name 'kd-vendingmachine'
-author 'KD Scripts'
+author 'Koma Development · komadev.dk'
 description 'Immersive, themed vending machines with a realistic custom NUI. Supports QBox, QBCore, ESX and standalone.'
 version '1.0.0'
-repository 'https://github.com/kd-scripts/kd-vendingmachine'
+repository 'https://github.com/OnkelKoma/KD-VendingMachine'
 
 ui_page 'web/index.html'
 
